@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <defs>
+    <linearGradient id="tumblerBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065A3D"/>
+      <stop offset="35%" stop-color="#0D8C60"/>
+      <stop offset="75%" stop-color="#086E4B"/>
+      <stop offset="100%" stop-color="#04422C"/>
+    </linearGradient>
+    <linearGradient id="lidGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D221C"/>
+      <stop offset="50%" stop-color="#1E3F35"/>
+      <stop offset="100%" stop-color="#0A1914"/>
+    </linearGradient>
+  </defs>
+  <rect x="98" y="10" width="12" height="44" rx="5" fill="#139B68"/>
+  <rect x="64" y="42" width="92" height="22" rx="8" fill="url(#lidGrad)"/>
+  <path d="M68 64H152L141 236C140.4 244 134 250 126 250H94C86 250 79.6 244 79 236L68 64Z" fill="url(#tumblerBody)"/>
+  <circle cx="110" cy="146" r="24" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="110" cy="146" r="19" fill="#00704A"/>
+  <path d="M110 133L112 138L117 137.5L113.5 141L115 146L110 143.5L105 146L106.5 141L103 137.5L108 138L110 133Z" fill="#FFFFFF"/>
+  <circle cx="110" cy="151" r="6" fill="#FFFFFF"/>
+</svg>

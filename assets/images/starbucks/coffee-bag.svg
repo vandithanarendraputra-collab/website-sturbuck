@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <defs>
+    <linearGradient id="bagGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#154D3A"/>
+      <stop offset="50%" stop-color="#0B7A53"/>
+      <stop offset="100%" stop-color="#073A29"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 34L156 34L164 56L160 228C160 238 152 246 142 246H78C68 246 60 238 60 228L56 56L64 34Z" fill="url(#bagGrad)"/>
+  <rect x="64" y="34" width="92" height="16" rx="4" fill="#072D20"/>
+  <rect x="74" y="76" width="72" height="114" rx="10" fill="#F3F6F5"/>
+  <circle cx="110" cy="118" r="21" fill="#00704A"/>
+  <path d="M110 104L112 109L117 108.5L113.5 112L115 117L110 114.5L105 117L106.5 112L103 108.5L108 109L110 104Z" fill="#FFFFFF"/>
+  <rect x="86" y="150" width="48" height="8" rx="4" fill="#0B7A53"/>
+  <rect x="92" y="164" width="36" height="6" rx="3" fill="#648379"/>
+</svg>
